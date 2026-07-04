@@ -15,7 +15,8 @@ st.set_page_config(
 # -----------------------------
 # Load Model
 # -----------------------------
-pipe = pickle.load(open("placement_model.pkl", "rb"))
+import joblib
+pipe = joblib.load("placement_model.pkl")
 
 # -----------------------------
 # Custom CSS
